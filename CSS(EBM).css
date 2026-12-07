@@ -1,0 +1,19 @@
+body{
+    background-image: url("fundo-do-site.jpg");
+    background-repeat:no-repeat;
+    background-position-y: top;
+    background-size: 100%;
+    background-attachment: fixed;
+ }
+h1{
+        text-align: center;
+        font-size: 100px;
+        font-family:'Times New Roman', Times, serif ;
+    }
+ #titulo {
+    background-repeat:no-repeat;
+    background-position: 50%;
+    background-position-y: top;
+    background-size: 50%;
+    background-attachment: fixed;
+}
